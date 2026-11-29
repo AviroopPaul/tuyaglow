@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuya Bulb Screen Sync on Mac, Like Ambilight | TuyaGlow</title>
+<meta name="description" content="Screen sync for Tuya and Smart Life smart bulbs. TuyaGlow is a free Mac app that makes your bulb follow the colors on your screen, like Ambilight. Local, no cloud.">
+<link rel="canonical" href="https://avirooppaul.github.io/tuyaglow/tuya-bulb-screen-sync/">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta name="theme-color" content="#16130f">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tuya Bulb Screen Sync on Mac, Like Ambilight | TuyaGlow">
+<meta property="og:description" content="Screen sync for Tuya and Smart Life smart bulbs. TuyaGlow is a free Mac app that makes your bulb follow the colors on your screen, like Ambilight. Local, no cloud.">
+<meta property="og:url" content="https://avirooppaul.github.io/tuyaglow/tuya-bulb-screen-sync/">
+<meta property="og:image" content="https://avirooppaul.github.io/tuyaglow/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://avirooppaul.github.io/tuyaglow/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "TuyaGlow",
+      "item": "https://avirooppaul.github.io/tuyaglow/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tuya bulb screen sync",
+      "item": "https://avirooppaul.github.io/tuyaglow/tuya-bulb-screen-sync/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can a Tuya smart bulb follow my screen like Ambilight?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on a Mac. TuyaGlow reads the main color on your display and sends it to a Tuya or Smart Life Wi-Fi bulb several times a second."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Netflix go black in screen sync?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Streaming apps block their video while any screen capture runs. This is copy protection. Use Music or Light mode while you watch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does screen sync record my screen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. TuyaGlow reads a tiny 64 by 36 picture to find the main color. Nothing is recorded or saved, and nothing leaves your Mac except the color sent to the bulb."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work with Wipro bulbs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Wipro Smart RGBCW 9W is tested. Wipro Wi-Fi bulbs are built on Tuya."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work with more than one monitor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It follows the display your active window is on, or you can pick a display."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="../"><img src="../icon.png" alt="TuyaGlow logo" width="30" height="30">TuyaGlow</a>
+    <a class="gh" href="https://github.com/AviroopPaul/tuyaglow">GitHub</a>
+  </header>
+  <p class="crumbs"><a href="../">TuyaGlow</a> / Tuya bulb screen sync</p>
+
+  <article>
+    <h1>Tuya bulb screen sync: make your bulb follow your Mac's screen</h1>
+    <p class="lede">Screen sync makes a light take the main color of your screen, like Ambilight or Hue Sync. TuyaGlow is a free Mac app that does this for Tuya, Smart Life and Wipro Wi-Fi bulbs.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/AviroopPaul/tuyaglow/releases/latest/download/TuyaGlow-macos.zip">Download TuyaGlow for Mac</a>
+      <span class="small">Free · macOS 14+ · Apple Silicon and Intel · MIT</span>
+    </div>
+    <div class="video">
+      <video src="../demo.mp4" poster="../og-image.png" autoplay muted loop playsinline aria-label="Demo: a smart bulb pulsing to music, strobing on a drop, following the screen and then warm white"></video>
+    </div>
+    <h2>How TuyaGlow screen sync works</h2>
+    <ul>
+      <li><b>Small screen sample.</b> Apple's ScreenCaptureKit gives the app a tiny 64 by 36 picture of the screen. Nothing is recorded or saved.</li>
+      <li><b>Main color.</b> TuyaGlow finds the main color in that picture and sends it to the bulb several times a second.</li>
+      <li><b>Instant changes.</b> Colors go to the bulb's direct control data point, so it changes at once instead of fading.</li>
+      <li><b>Right display.</b> It follows the display your active window is on, or you pick one display.</li>
+      <li><b>Local.</b> It talks to the bulb on your Wi-Fi with Tuya's local protocol 3.3, 3.4 or 3.5. No cloud.</li>
+    </ul>
+
+    <h2>Good uses</h2>
+    <ul>
+      <li><b>Games.</b> The room takes the color of the scene.</li>
+      <li><b>YouTube and local videos.</b> The bulb follows the picture.</li>
+      <li><b>Mood light.</b> The bulb matches your wallpaper or work.</li>
+    </ul>
+
+    <div class="note"><b>Netflix and Prime Video go black.</b> Streaming apps block their video while any screen capture runs. This is copy protection, and no screen sync app can read those colors. Use Music or Light mode while you watch.</div>
+
+    <h2>Tips for smooth screen sync</h2>
+    <ul>
+      <li><b>Same network.</b> The Mac and the bulb must be on the same router. The bulb uses 2.4 GHz, but the Mac can be on 5 GHz.</li>
+      <li><b>No VPN.</b> Turn off VPNs and guest-network isolation, or the Mac cannot reach the bulb.</li>
+      <li><b>Max brightness.</b> Set a limit if the bulb is too bright on white screens.</li>
+    </ul>
+
+    <h2>Other options</h2>
+    <p>TuyaGlow is for macOS. On Windows, look at <a href="https://github.com/parkzinc/OpenTuyaSync">OpenTuyaSync</a> or <a href="https://github.com/Minlor/LumiSync">LumiSync</a>.</p>
+    <h2>Set up in five steps</h2>
+    <ol>
+      <li><b>Install.</b> Download <a href="https://github.com/AviroopPaul/tuyaglow/releases/latest/download/TuyaGlow-macos.zip">TuyaGlow-macos.zip</a>, move TuyaGlow to Applications, right-click it and choose Open.</li>
+      <li><b>Use Smart Life.</b> Your bulb must be in the Smart Life or Tuya Smart app. If it is in a brand app such as Wipro Next, remove it there and add it in Smart Life.</li>
+      <li><b>Get the bulb's key.</b> Run the included script and scan its QR code with Smart Life. It prints the device ID and local key. You do not need a Tuya developer account.</li>
+      <li><b>Connect.</b> In TuyaGlow, open Bulb settings, paste the ID and key, click Find on Wi-Fi, then Save.</li>
+      <li><b>Allow Screen Recording.</b> macOS asks the first time. This lets the app hear system sound and see screen colors. Nothing is saved.</li>
+    </ol>
+    <p><a href="https://github.com/AviroopPaul/tuyaglow#setup">Full setup guide and troubleshooting</a></p>
+
+    <h2>Questions</h2>
+    <details><summary>Can a Tuya smart bulb follow my screen like Ambilight?</summary><p>Yes, on a Mac. TuyaGlow reads the main color on your display and sends it to a Tuya or Smart Life Wi-Fi bulb several times a second.</p></details>
+    <details><summary>Why does Netflix go black in screen sync?</summary><p>Streaming apps block their video while any screen capture runs. This is copy protection. Use Music or Light mode while you watch.</p></details>
+    <details><summary>Does screen sync record my screen?</summary><p>No. TuyaGlow reads a tiny 64 by 36 picture to find the main color. Nothing is recorded or saved, and nothing leaves your Mac except the color sent to the bulb.</p></details>
+    <details><summary>Does it work with Wipro bulbs?</summary><p>Yes. The Wipro Smart RGBCW 9W is tested. Wipro Wi-Fi bulbs are built on Tuya.</p></details>
+    <details><summary>Does it work with more than one monitor?</summary><p>Yes. It follows the display your active window is on, or you can pick a display.</p></details>
+  </article>
+
+  <section class="guides">
+    <h2>More guides</h2>
+    <div class="grid">
+      <a class="card" href="../wipro-smart-bulb-music-sync/"><h3>Wipro smart bulb music sync</h3></a>
+      <a class="card" href="../tuya-bulb-music-sync/"><h3>Tuya and Smart Life bulb music sync</h3></a>
+      <a class="card" href="../"><h3>TuyaGlow home</h3></a>
+    </div>
+  </section>
+
+  <footer>
+    TuyaGlow is free and open source under the MIT license. Made by <a href="https://avirooppaul.site">Aviroop Paul</a>.
+    Not affiliated with Tuya, Smart Life, Wipro or Syska. <a href="https://github.com/AviroopPaul/tuyaglow">Source on GitHub</a>.
+  </footer>
+</div>
+</body>
+</html>
