@@ -16,9 +16,9 @@ Fully local. No cloud while it runs. Free and open source.</p>
 
 TuyaGlow is a small menu bar app. It makes a Tuya Wi-Fi bulb react to the music playing on your Mac, follow the colors on your screen, or act as a normal bulb with whites and any color. It talks to the bulb directly on your Wi-Fi. Many smart bulbs sold in India and elsewhere are Tuya bulbs under another brand, so this works with a lot of them.
 
-Website: **https://tuyaglow.avirooppaul.site/**
+Website: **https://tuyaglow.vercel.app/**
 
-Guides: [Wipro smart bulb music sync](https://tuyaglow.avirooppaul.site/wipro-smart-bulb-music-sync/) · [Tuya and Smart Life bulb music sync](https://tuyaglow.avirooppaul.site/tuya-bulb-music-sync/) · [Tuya bulb screen sync](https://tuyaglow.avirooppaul.site/tuya-bulb-screen-sync/)
+Guides: [Wipro smart bulb music sync](https://tuyaglow.vercel.app/wipro-smart-bulb-music-sync/) · [Tuya and Smart Life bulb music sync](https://tuyaglow.vercel.app/tuya-bulb-music-sync/) · [Tuya bulb screen sync](https://tuyaglow.vercel.app/tuya-bulb-screen-sync/)
 
 ## Set up with an AI agent (fastest)
 
@@ -60,7 +60,7 @@ Tested your bulb? Please [open an issue](https://github.com/AviroopPaul/tuyaglow
 
 ## Wipro smart bulb music sync
 
-Wipro Wi-Fi smart bulbs are built on Tuya, so TuyaGlow can sync them to music on your Mac. The Wipro Next app's own music mode listens through the phone mic, so it reacts to room noise and loudness. TuyaGlow reads the Mac's system audio and flashes on the beat of the song. Move the bulb from Wipro Next to Smart Life once (step 2 below). It keeps working with Alexa and Google Assistant. Wipro Bluetooth bulbs do not work. More in the [Wipro guide](https://tuyaglow.avirooppaul.site/wipro-smart-bulb-music-sync/).
+Wipro Wi-Fi smart bulbs are built on Tuya, so TuyaGlow can sync them to music on your Mac. The Wipro Next app's own music mode listens through the phone mic, so it reacts to room noise and loudness. TuyaGlow reads the Mac's system audio and flashes on the beat of the song. Move the bulb from Wipro Next to Smart Life once (step 2 below). It keeps working with Alexa and Google Assistant. Wipro Bluetooth bulbs do not work. More in the [Wipro guide](https://tuyaglow.vercel.app/wipro-smart-bulb-music-sync/).
 
 ## Setup
 
