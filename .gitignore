@@ -4,3 +4,5 @@ build/
 __pycache__/
 smartlife-login-qr.png
 docs/superpowers/
+.vercel
+.env*
