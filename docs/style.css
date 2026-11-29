@@ -1,0 +1,59 @@
+:root {
+  --bg: #f5f1ea; --surface: #ece6dc; --ink: #24201b; --muted: #6e655a; --line: #d9d0c3;
+  --accent: #b5743a; --accent-ink: #fff8ef; --code: #e6dfd3;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #16130f; --surface: #201c17; --ink: #ece5da; --muted: #a39887; --line: #342e27;
+          --accent: #d29455; --accent-ink: #1a140d; --code: #29241e; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Geist, -apple-system, system-ui, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+header.nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; text-decoration: none; color: var(--ink); }
+.brand img { width: 30px; height: 30px; }
+.nav a.gh { color: var(--muted); text-decoration: none; font-size: 15px; }
+.hero { padding: 48px 0 28px; }
+.hero h1 { font-size: clamp(32px, 5vw, 50px); line-height: 1.12; margin: 0 0 16px; font-weight: 600; letter-spacing: -0.02em; max-width: 760px; }
+.hero p { color: var(--muted); font-size: 19px; max-width: 640px; margin: 0 0 26px; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 500; text-decoration: none; font-size: 16px; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.btn.ghost { border: 1px solid var(--line); color: var(--ink); }
+.small { color: var(--muted); font-size: 14px; }
+.video { margin: 30px 0 10px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #111; }
+.video video { display: block; width: 100%; height: auto; }
+section { padding: 38px 0; border-top: 1px solid var(--line); }
+h2 { font-size: 26px; margin: 0 0 18px; font-weight: 600; letter-spacing: -0.01em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 600; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.tag { display: inline-block; font: 12px "Geist Mono", ui-monospace, monospace; color: var(--accent); margin-bottom: 8px; }
+ol.steps { margin: 0; padding-left: 22px; }
+ol.steps li { margin: 0 0 10px; }
+code, pre { font-family: "Geist Mono", ui-monospace, monospace; font-size: 14px; }
+code { background: var(--code); padding: 2px 6px; border-radius: 5px; }
+pre { background: var(--code); padding: 14px 16px; border-radius: 10px; overflow-x: auto; margin: 10px 0 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; }
+details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+summary { cursor: pointer; font-weight: 500; }
+details p { color: var(--muted); margin: 8px 0 0; }
+footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+@media (max-width: 600px) { body { font-size: 16px; } .hero { padding-top: 24px; } table.bulbs th:nth-child(3), table.bulbs td:nth-child(3) { display: none; } }
+.guides a.card { display: block; text-decoration: none; color: var(--ink); }
+.guides a.card:hover { border-color: var(--accent); }
+.crumbs { font-size: 14px; color: var(--muted); margin: 8px 0 0; }
+.crumbs a { color: var(--muted); }
+article { max-width: 720px; }
+article h1 { font-size: clamp(30px, 4.5vw, 44px); line-height: 1.15; margin: 24px 0 14px; font-weight: 600; letter-spacing: -0.02em; }
+article .lede { color: var(--muted); font-size: 19px; margin: 0 0 22px; }
+article h2 { margin-top: 38px; }
+article ul, article ol { padding-left: 22px; }
+article li { margin: 0 0 8px; }
+article .video { margin: 22px 0; }
+.note { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 20px 0; }

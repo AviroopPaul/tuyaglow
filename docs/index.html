@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TuyaGlow: Music and Screen Sync for Tuya Smart Bulbs on Mac</title>
-<meta name="description" content="Free, open source Mac app that syncs Tuya and Smart Life smart bulbs to music and screen colors. Works with Wipro and other Tuya Wi-Fi bulbs. Local control, no cloud.">
+<title>Music and Screen Sync for Wipro and Tuya Smart Bulbs | TuyaGlow</title>
+<meta name="description" content="Free Mac app for smart bulb music sync and screen sync. Your Wipro, Tuya or Smart Life Wi-Fi bulb pulses to the beat or follows your screen. Local, no cloud.">
 <meta name="keywords" content="Tuya smart bulb, Smart Life bulb, music sync, sound reactive light, Mac, macOS, screen sync, Ambilight, Wipro smart bulb, Syska smart bulb, Tuya local control, RGB bulb, India">
 <link rel="canonical" href="https://avirooppaul.github.io/tuyaglow/">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -32,6 +32,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "macOS 14 or later",
   "softwareVersion": "0.1.0",
+  "keywords": "smart bulb music sync, Wipro smart bulb music sync, Tuya bulb music sync, Smart Life music sync, Tuya bulb screen sync, Ambilight",
   "url": "https://avirooppaul.github.io/tuyaglow/",
   "downloadUrl": "https://github.com/AviroopPaul/tuyaglow/releases/latest/download/TuyaGlow-macos.zip",
   "image": "https://avirooppaul.github.io/tuyaglow/og-image.png",
@@ -59,66 +60,29 @@
   ]
 }
 </script>
-<style>
-:root {
-  --bg: #f5f1ea; --surface: #ece6dc; --ink: #24201b; --muted: #6e655a; --line: #d9d0c3;
-  --accent: #b5743a; --accent-ink: #fff8ef; --code: #e6dfd3;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "TuyaGlow demo: smart bulb music sync and screen sync on a Mac",
+  "description": "A Tuya smart bulb pulses to music, strobes on a drop, follows the screen color, then turns warm white.",
+  "thumbnailUrl": "https://avirooppaul.github.io/tuyaglow/og-image.png",
+  "contentUrl": "https://avirooppaul.github.io/tuyaglow/demo.mp4",
+  "uploadDate": "2026-11-14"
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #16130f; --surface: #201c17; --ink: #ece5da; --muted: #a39887; --line: #342e27;
-          --accent: #d29455; --accent-ink: #1a140d; --code: #29241e; }
-}
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Geist, -apple-system, system-ui, sans-serif; }
-a { color: var(--accent); }
-.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-header.nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; text-decoration: none; color: var(--ink); }
-.brand img { width: 30px; height: 30px; }
-.nav a.gh { color: var(--muted); text-decoration: none; font-size: 15px; }
-.hero { padding: 48px 0 28px; }
-.hero h1 { font-size: clamp(32px, 5vw, 50px); line-height: 1.12; margin: 0 0 16px; font-weight: 600; letter-spacing: -0.02em; max-width: 760px; }
-.hero p { color: var(--muted); font-size: 19px; max-width: 640px; margin: 0 0 26px; }
-.cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-.btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 500; text-decoration: none; font-size: 16px; }
-.btn.primary { background: var(--accent); color: var(--accent-ink); }
-.btn.ghost { border: 1px solid var(--line); color: var(--ink); }
-.small { color: var(--muted); font-size: 14px; }
-.video { margin: 30px 0 10px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #111; }
-.video video { display: block; width: 100%; height: auto; }
-section { padding: 38px 0; border-top: 1px solid var(--line); }
-h2 { font-size: 26px; margin: 0 0 18px; font-weight: 600; letter-spacing: -0.01em; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
-.card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 600; }
-.card p { margin: 0; color: var(--muted); font-size: 15px; }
-.tag { display: inline-block; font: 12px "Geist Mono", ui-monospace, monospace; color: var(--accent); margin-bottom: 8px; }
-ol.steps { margin: 0; padding-left: 22px; }
-ol.steps li { margin: 0 0 10px; }
-code, pre { font-family: "Geist Mono", ui-monospace, monospace; font-size: 14px; }
-code { background: var(--code); padding: 2px 6px; border-radius: 5px; }
-pre { background: var(--code); padding: 14px 16px; border-radius: 10px; overflow-x: auto; margin: 10px 0 0; }
-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { color: var(--muted); font-weight: 500; }
-details { border-bottom: 1px solid var(--line); padding: 12px 0; }
-summary { cursor: pointer; font-weight: 500; }
-details p { color: var(--muted); margin: 8px 0 0; }
-footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
-@media (max-width: 600px) { body { font-size: 16px; } .hero { padding-top: 24px; } th:nth-child(3), td:nth-child(3) { display: none; } }
-</style>
+</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <header class="nav">
-    <a class="brand" href="./"><img src="icon.png" alt="">TuyaGlow</a>
+    <a class="brand" href="./"><img src="icon.png" alt="TuyaGlow logo" width="30" height="30">TuyaGlow</a>
     <a class="gh" href="https://github.com/AviroopPaul/tuyaglow">GitHub</a>
   </header>
 
   <div class="hero">
-    <h1>Make your Tuya smart bulb dance to your Mac's music.</h1>
-    <p>TuyaGlow is a free Mac app for Tuya and Smart Life Wi-Fi bulbs. The bulb pulses on the beat, follows your screen, or works as a normal light. It runs on your Wi-Fi only. No cloud.</p>
+    <h1>Music sync and screen sync for Wipro, Tuya and Smart Life bulbs on your Mac.</h1>
+    <p>TuyaGlow is a free Mac app that makes your smart bulb dance to the music on your Mac. The bulb pulses on the beat, follows your screen like Ambilight, or works as a normal light. It works with Wipro and other Tuya Wi-Fi bulbs, on your Wi-Fi only. No cloud.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/AviroopPaul/tuyaglow/releases/latest/download/TuyaGlow-macos.zip">Download for Mac</a>
       <a class="btn ghost" href="https://github.com/AviroopPaul/tuyaglow#setup">Setup guide</a>
@@ -140,9 +104,9 @@ footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top:
   </section>
 
   <section>
-    <h2>Works with Tuya bulbs</h2>
+    <h2>Works with Wipro and other Tuya bulbs</h2>
     <p>Many smart bulbs are Tuya bulbs under another brand. If your Wi-Fi bulb pairs with <b>Smart Life</b> or <b>Tuya Smart</b>, it should work.</p>
-    <table>
+    <table class="bulbs">
       <tr><th>Bulb</th><th>Status</th><th>App</th></tr>
       <tr><td>Wipro Smart RGBCW 9W</td><td>Tested, protocol 3.5</td><td>Wipro Next / Smart Life</td></tr>
       <tr><td>Syska Smart LED</td><td>Pairs with Smart Life. Not tested yet</td><td>Smart Life</td></tr>
@@ -163,6 +127,15 @@ footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top:
       <li><b>Pick a mode.</b> Play music, open a video, or set a warm white.</li>
     </ol>
     <p><a href="https://github.com/AviroopPaul/tuyaglow#setup">Full setup guide and troubleshooting</a></p>
+  </section>
+
+  <section class="guides">
+    <h2>Guides</h2>
+    <div class="grid">
+      <a class="card" href="wipro-smart-bulb-music-sync/"><span class="tag">WIPRO</span><h3>Wipro smart bulb music sync</h3><p>Sync a Wipro bulb to Spotify or YouTube on your Mac, not just the phone mic.</p></a>
+      <a class="card" href="tuya-bulb-music-sync/"><span class="tag">TUYA</span><h3>Tuya and Smart Life bulb music sync</h3><p>Phone-mic music mode compared with real system-audio beat sync.</p></a>
+      <a class="card" href="tuya-bulb-screen-sync/"><span class="tag">SCREEN</span><h3>Tuya bulb screen sync</h3><p>Make your bulb follow your screen colors like Ambilight.</p></a>
+    </div>
   </section>
 
   <section>
